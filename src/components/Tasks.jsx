@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 import Button from "./Button";
 
 function Tasks({ tasks, onTaskClick, onDeleteTaskClick }) {
-  const navegate = useNavigate();
+  const navigate = useNavigate();
 
   function onSeeDetailsClick(task) {
     // CRIAR OS PARÂMETROS DA URL PARA ENVIO DOS DADOS
@@ -14,7 +14,7 @@ function Tasks({ tasks, onTaskClick, onDeleteTaskClick }) {
     query.set("description", task.description);
 
     // REDIRECIONAR PARA A PÁGINA DE DETALHES
-    navegate(`/task?${query.toString()}`);
+    navigate(`/task?${query.toString()}`);
   }
 
   return (

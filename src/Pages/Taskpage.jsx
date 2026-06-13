@@ -14,7 +14,7 @@ function TaskPage() {
 
   return (
     <div className="h-screen w-screen bg-purple-700 p-6">
-      <div className="w-[500px] space-y-4">
+      <div className="w-[500px] mx-auto space-y-4">
         {/* RETORNAR PARA A PÁGINA ANTERIOR */}
         <button onClick={() => navigate(-1)}>
           <ChevronLeftIcon />
