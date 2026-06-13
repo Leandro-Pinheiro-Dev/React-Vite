@@ -29,7 +29,10 @@ function Tasks({ tasks, onTaskClick, onDeleteTaskClick }) {
               task.isCompleted ? "line-through" : ""
             }`}
           >
-            {task.isCompleted && <CheckIcon />}
+            <span className="w-5">
+              {task.isCompleted ? <CheckIcon size={18} /> : null}
+            </span>
+
             {task.title}
           </button>
           {/* VISUALIZAR OS DETALHES DA TAREFA */}
